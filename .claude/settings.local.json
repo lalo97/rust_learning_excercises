@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rustc:*)",
+      "Bash(~/.cargo/bin/rustc:*)",
+      "Bash(cargo build:*)",
+      "Bash(/c/Users/eduar/.cargo/bin/cargo build:*)",
+      "Bash(/c/Users/eduar/.cargo/bin/rustup toolchain:*)"
+    ]
+  }
+}
